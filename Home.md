@@ -1,0 +1,1 @@
+![prt sc](file:///C:/Users/2-%D0%90/Desktop/HomWork2/homwork2.html)![prt sc](file:///C:/Users/2-%D0%90/Desktop/HomWork2/homwork2.html)![prt sc](file:///C:/Users/2-%D0%90/Desktop/HomWork2/homwork2.html)![prt sc](file:///C:/Users/2-%D0%90/Desktop/HomWork2/homwork2.html)![prt sc](file:///C:/Users/2-%D0%90/Desktop/HomWork2/homwork2.html)
